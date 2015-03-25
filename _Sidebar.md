@@ -1,2 +1,2 @@
 * [[Command Design]]
-  *  [[Command Design: init]]
+  *  [[init]]
