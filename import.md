@@ -1,4 +1,4 @@
-# quince init
+# quince import
 
 ## Purpose
 
