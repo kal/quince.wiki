@@ -1,2 +1,7 @@
 * [[Command Design]]
   *  [[init]]
+  *  [[import]]
+  *  [[export]]
+  *  [[assert]]
+  *  [[retract]]
+  *  [[namespace]]
