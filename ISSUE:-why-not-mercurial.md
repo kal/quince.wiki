@@ -1,0 +1,3 @@
+Maybe it would make more sense to base this work on top of Mercurial as it is already written in Python and so provides Python extension points. The main reason for going with Git is that I am personally more familiar with Git and the way it works. 
+
+Maybe start with a simple minimal system based on Git and if it works and is useful consider options about integrating it better with Git (e.g. convert the code to C); or move the code over to Mercurial.
