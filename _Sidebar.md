@@ -6,3 +6,4 @@
   *  [[retract]]
   *  [[namespace]]
   *  [[diff]]
+  *  [[push]]
