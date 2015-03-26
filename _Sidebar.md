@@ -11,3 +11,4 @@
 * Open Issues
   *  [[ISSUE: quince push state]]
   *  [[ISSUE: git subcommand]]
+  *  [[ISSUE: why not mercurial]]
