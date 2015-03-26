@@ -1,4 +1,4 @@
-* [[Command Design]]
+* Command Design
   *  [[init]]
   *  [[import]]
   *  [[export]]
@@ -8,3 +8,6 @@
   *  [[diff]]
   *  [[push]]
   *  [[remote]]
+* Open Issues
+  *  [[ISSUE: quince push state]]
+  *  [[ISSUE: git subcommand]]
